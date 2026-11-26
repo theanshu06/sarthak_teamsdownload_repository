@@ -1,0 +1,16 @@
+# Downloaded recordings - never commit these
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.part
+recordings/
+
+# Cached Microsoft sign-in (contains a refresh token)
+.teams_recording_token_cache.json
+
+__pycache__/
+*.pyc
+*.bak
